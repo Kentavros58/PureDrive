@@ -6,6 +6,8 @@ PureDrive is an independent project dedicated to enhancing the sim racing experi
 
 The project brings together functionality, customization and accessibility, providing sim racing enthusiasts with practical tools to build and improve their own racing setups.
 
+
+
 ## What is PureDrive?
 
 PureDrive is built around three main areas:
@@ -19,6 +21,8 @@ DIY hardware projects and documentation focused on tactile feedback solutions, h
 ### SimHub Profiles
 Custom SimHub profiles and configurations designed to simplify setup and improve compatibility with supported sim racing titles and hardware.
 
+
+
 ## Our Philosophy
 
 PureDrive is built on a few simple principles:
@@ -29,11 +33,15 @@ PureDrive is built on a few simple principles:
 - **Quality:** attention to detail in both functionality and design.
 - **Community:** sharing knowledge and resources with the sim racing community.
 
+
+
 ## Website
 
 Explore the project, discover available resources and access downloads:
 
-**[PureDrive – Official Website](https://YOUR-USERNAME.github.io/puredrive/)**
+**[PureDrive – Official Website]([https://YOUR-USERNAME.github.io/puredrive/](https://kentavros58.github.io/PureDrive/))**
+
+
 
 ## Support the Project
 
@@ -44,12 +52,18 @@ PureDrive is an independent project. If you find its resources useful and would 
 
 Every contribution is appreciated and helps keep the project growing.
 
+
+
 ## Disclaimer
 
 PureDrive is an independent community project and is not affiliated with or endorsed by SimHub, its developers, or the manufacturers of the supported games and hardware.
 
 All trademarks and product names belong to their respective owners.
 
+
+
 ---
+
+
 
 **PureDrive – Built for Sim Racing Enthusiasts.**
