@@ -1,0 +1,11 @@
+﻿Numero;Foto caricata (originale);Risoluzione;Dimensione byte;SHA256;Percorso asset nuovo;Percorsi precedenti (galleria e postazione)
+01;01_closeup_wheel_pedals_redgrade.png;1086 x 1448;2438619;133aad19616aed5a4f9a290090c4f0bd8418999a3fc1850456a8915775eb9781;assets/photos/01_closeup_wheel_pedals_redgrade.png;assets/gallery/01-postazione-completa.jpg | assets/rig/01-postazione-completa.jpg
+02;02_desk_wheel_shifter_redgrade.png;1086 x 1448;2374146;9cf1b7cfe88b1709f9d285fd1b9e33eb9b86f9c5e3ad6458568960f46dea9fdf;assets/photos/02_desk_wheel_shifter_redgrade.png;assets/rig/02-comandi-postazione.jpg
+03;03_room_setup_redgrade.png;1086 x 1448;2724220;001d90dfa2933dfe13253000ea145ec7d3dfefec07774a23cb5ac3d10e66c1f8;assets/photos/03_room_setup_redgrade.png;assets/gallery/03-bass-shaker-sedia.jpg | assets/rig/03-shaker-cablaggio.jpg
+04;04_fan_module_redgrade.png;1448 x 1086;2407462;ed2b503a5511af3bbf97d8f8b6757e5b84bc4e3ddf021993a0ee45ce85809a84;assets/photos/04_fan_module_redgrade.png;assets/gallery/04-centralina-shaker.jpg | assets/rig/04-centralina-shakers.jpg
+05;05_steering_pedals_redgrade.png;1086 x 1448;2205248;45849aca2ee7fbf13bfe8610034ada0628c3e7fd417f20f2c61b7e8f5d3fe376;assets/photos/05_steering_pedals_redgrade.png;assets/gallery/02-volante-pedaliera.jpg | assets/rig/05-volante-pedaliera.jpg
+06;06_top_view_rig_redgrade.png;1086 x 1448;2391880;ccf575a5a22002f48a6059507151e0d50fa6948c2efadaaaa6d39c15374979f9;assets/photos/06_top_view_rig_redgrade.png;assets/rig/06-pedaliera-molle.jpg
+07;07_shifter_detail_redgrade.png;1086 x 1448;2237401;0a7cd9dd06634f0b436a69f278af70583a89a633eb8b40b681b63c504a421598;assets/photos/07_shifter_detail_redgrade.png;assets/gallery/05-cambio-freno-a-mano.jpg | assets/rig/07-cambio-freno-mano.jpg
+08;08_seat_hinge_wide_redgrade.png;1086 x 1448;2302909;52d6a0411766c5be04de712ec6c5941b285bcb6bcad181a616c1cbf6ea86515e;assets/photos/08_seat_hinge_wide_redgrade.png;assets/rig/08-retro-pedaliera.jpg
+09;09_seat_hinge_close_redgrade.png;1086 x 1448;2754958;e15315ae3e3866b3e58c88580c19fe1b756efb85406d60204a542cf0520de3ad;assets/photos/09_seat_hinge_close_redgrade.png;assets/rig/09-montaggio-shaker-sedia.jpg
+10;10_pedals_close_redgrade.png;1086 x 1448;2686936;69ac40a57a5e7324cf7c5ad0b53ca1e3552158eaa2e3687bf6f31c952167f42e;assets/photos/10_pedals_close_redgrade.png;assets/rig/10-supporto-comandi.jpg
