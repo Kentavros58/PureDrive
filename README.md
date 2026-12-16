@@ -39,7 +39,7 @@ PureDrive is built on a few simple principles:
 
 Explore the project, discover available resources and access downloads:
 
-**[PureDrive – Official Website]([https://YOUR-USERNAME.github.io/puredrive/](https://kentavros58.github.io/PureDrive/))**
+**[PureDrive – Official Website]([https://kentavros58.github.io/PureDrive/])**
 
 
 
