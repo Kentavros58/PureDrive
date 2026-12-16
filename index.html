@@ -22,7 +22,7 @@ body{margin:0;background:#090a0d}
 #pd-preview .pd-brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:clamp(18px,2.4vw,25px);letter-spacing:-1px;white-space:nowrap}
 #pd-preview .pd-brand svg{width:32px;height:32px;color:var(--red)}
 #pd-preview .pd-brand .thin{font-weight:400}
-#pd-preview .pd-links{display:flex;gap:clamp(9px,2.5vw,26px);flex-wrap:wrap;justify-content:flex-end}
+#pd-preview .pd-links{display:flex;gap:clamp(9px,2.5vw,26px);flex-wrap:wrap;justify-content:flex-end;margin-left:auto}
 #pd-preview .pd-links button{border:none;background:none;color:#989ba4;font-size:10px;letter-spacing:.1em;font-weight:700;padding:10px 0;transition:color .2s}
 #pd-preview .pd-links button.active,#pd-preview .pd-links button:hover{color:white}
 #pd-preview .pd-links button.active:after{content:'';display:block;width:14px;height:2px;background:var(--red);position:relative;top:8px}
@@ -1032,7 +1032,7 @@ body{margin:0;background:#090a0d}
     border-bottom:1px solid #24252b;border-radius:0;
     font-size:14px;line-height:1.4;letter-spacing:.02em;color:#b9bbc5;
   }
-  #pd-preview .pd-nav .pd-links button:last-child{border-bottom:none;}
+  #pd-preview .pd-nav .pd-links button:last-of-type{border-bottom:none;}
   #pd-preview .pd-nav .pd-links button.active{color:#fff;}
   #pd-preview .pd-nav .pd-links button.active:after{display:none;}
   #pd-preview .pd-nav .pd-links button.active:before{
@@ -6622,11 +6622,27 @@ body{margin:0;background:#090a0d}
 }
 
 /* Language selector */
-#pd-preview .pd-language-toggle{margin-left:18px;flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid #454650;border-radius:7px;background:#17181e;color:#f4f4f6;font:700 11px/1 inherit;letter-spacing:.08em;cursor:pointer;transition:border-color .2s,color .2s}
+#pd-preview .pd-language-toggle{margin-left:clamp(12px,1.8vw,22px);flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;padding:6px 8px;border:1px solid #393a43;border-radius:6px;background:#15161b;color:#f4f4f6;font:700 10px/1 inherit;letter-spacing:.07em;cursor:pointer;transition:border-color .2s,color .2s}
 #pd-preview .pd-language-toggle:hover{border-color:#f15f68;color:#fff}
 #pd-preview .pd-language-toggle .pd-lang-current{color:#f15f68}
 #pd-preview .pd-language-toggle .pd-lang-divider,#pd-preview .pd-language-toggle .pd-lang-other{color:#a7a9b3}
-@media(max-width:900px){#pd-preview .pd-language-toggle{margin-left:auto;margin-right:12px;position:absolute;right:58px;top:50%;transform:translateY(-50%);z-index:5}}
+@media(max-width:820px){
+ #pd-preview .pd-nav .pd-language-toggle{margin:10px 0 0;padding:10px 11px;align-self:flex-start;order:99;font-size:11px}
+ #pd-preview .pd-nav .pd-links{align-items:stretch}
+}
+
+
+/* Support cards are fully clickable; preserve the site's original card typography and colors. */
+#pd-preview [data-pd-page="support"] a.pd-support-method,
+#pd-preview [data-pd-page="support"] a.pd-support-method:link,
+#pd-preview [data-pd-page="support"] a.pd-support-method:visited,
+#pd-preview [data-pd-page="support"] a.pd-support-method:hover,
+#pd-preview [data-pd-page="support"] a.pd-support-method:active{
+  color:inherit!important;text-decoration:none!important;
+}
+#pd-preview [data-pd-page="support"] a.pd-support-method h3{color:#f5f5f7!important;text-decoration:none!important;}
+#pd-preview [data-pd-page="support"] a.pd-support-method p{color:#afb1bb!important;text-decoration:none!important;}
+#pd-preview [data-pd-page="support"] a.pd-support-method .pd-support-pending{color:#f0737b!important;text-decoration:none!important;}
 
 </style>
 <script async src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
@@ -6647,8 +6663,8 @@ body{margin:0;background:#090a0d}
 <button type="button" data-pd-view="profiles">Profili SimHub</button>
 <button type="button" data-pd-view="downloads">Download</button>
 <button type="button" data-pd-view="support">Supporta</button>
-</nav>
 <button type="button" class="pd-language-toggle" id="pd-language-toggle" aria-label="Switch language" title="Switch language"><span class="pd-lang-current">IT</span><span class="pd-lang-divider">|</span><span class="pd-lang-other">EN</span></button>
+</nav>
 </header>
 <main>
 <div class="pd-view active" data-pd-page="home">
