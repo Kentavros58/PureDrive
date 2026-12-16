@@ -6644,6 +6644,31 @@ body{margin:0;background:#090a0d}
 #pd-preview [data-pd-page="support"] a.pd-support-method p{color:#afb1bb!important;text-decoration:none!important;}
 #pd-preview [data-pd-page="support"] a.pd-support-method .pd-support-pending{color:#f0737b!important;text-decoration:none!important;}
 
+
+
+/* v1.0.2 — Desktop hero optical alignment.
+   Home photography remains untouched. On wide screens, bring the text and
+   right-side render inward by half the gap between the viewport edge and
+   the aligned body column. The offset fades out on tablet/mobile. */
+@media (min-width: 951px) {
+  #pd-preview .pd-view:not([data-pd-page="home"]) .pd-hero {
+    --pd-hero-optical-inset: clamp(0px, (100vw - 1100px) / 4, 180px);
+    padding-inline-start: calc(var(--pd-page-gutter, 3.5vw) + var(--pd-hero-optical-inset));
+    padding-inline-end: calc(var(--pd-page-gutter, 3.5vw) + var(--pd-hero-optical-inset));
+  }
+
+  /* Keep the right-hand render visually balanced with the shifted copy. */
+  #pd-preview .pd-view:not([data-pd-page="home"]) .pd-hero-emblem {
+    right: calc(var(--pd-page-gutter, 3.5vw) + var(--pd-hero-optical-inset));
+  }
+}
+
+@media (max-width: 950px) {
+  #pd-preview .pd-view:not([data-pd-page="home"]) .pd-hero {
+    padding-inline: var(--pd-page-gutter, 28px);
+  }
+}
+
 </style>
 <script async src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
 </head>
